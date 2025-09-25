@@ -1,0 +1,73 @@
+3GPP TS 38.133 V17.0.0 (2022-03)
+NR; Requirements for support of radio resource management
+
+6.1 Power Control
+6.1.1 Uplink Power Control
+The UE shall implement uplink power control according to the procedures specified in clause 6.1.1.1.
+
+6.1.1.1 Power Control Procedures
+The UE shall adjust its transmit power based on TPC commands received from the network.
+
+6.1.1.2 Power Control Accuracy
+The uplink power control accuracy shall be within ±0.5 dB of the commanded power level.
+
+6.1.2 Downlink Power Control
+The BS shall implement downlink power control according to the procedures specified in clause 6.1.2.1.
+
+6.1.2.1 Power Control Accuracy
+The downlink power control accuracy shall be within ±0.3 dB of the commanded power level.
+
+7.2 Handover
+7.2.1 Handover Procedures
+The UE shall support handover procedures as specified in clause 7.2.1.1.
+
+7.2.1.1 Handover Success Rate
+The handover success rate shall be at least 95% under normal conditions.
+
+7.2.2 Handover Timing
+The handover procedure shall complete within 100 ms for intra-frequency handover.
+The handover procedure shall complete within 200 ms for inter-frequency handover.
+
+7.2.3 Handover Measurement Requirements
+The UE shall perform handover measurements according to the requirements specified in clause 7.2.3.1.
+
+7.2.3.1 Measurement Accuracy
+The measurement accuracy shall be within ±2 dB for RSRP and ±1 dB for RSRQ.
+
+7.3 Admission Control
+7.3.1 Admission Control Procedures
+The UE shall follow admission control procedures as specified in clause 7.3.1.1.
+
+7.3.1.1 Admission Control Criteria
+The UE shall be admitted to the network based on the criteria specified in clause 7.3.1.2.
+
+7.3.1.2 Admission Control Parameters
+The admission control shall consider the following parameters:
+- Available resources
+- UE capabilities
+- Network load
+- Quality of Service requirements
+
+7.4 Load Balancing
+7.4.1 Load Balancing Procedures
+The UE shall participate in load balancing procedures as specified in clause 7.4.1.1.
+
+7.4.1.1 Load Balancing Criteria
+The load balancing shall be performed based on the criteria specified in clause 7.4.1.2.
+
+7.4.1.2 Load Balancing Parameters
+The load balancing shall consider the following parameters:
+- Cell load
+- UE distribution
+- Traffic patterns
+- Resource availability
+
+7.5 Mobility Management
+7.5.1 Mobility Procedures
+The UE shall support mobility procedures as specified in clause 7.5.1.1.
+
+7.5.1.1 Mobility Success Rate
+The mobility success rate shall be at least 98% under normal conditions.
+
+7.5.2 Mobility Timing
+The mobility procedure shall complete within 150 ms for intra-RAT mobility.

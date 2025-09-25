@@ -1,0 +1,20 @@
+2025-09-18 12:57:05.600 | INFO     | vector_store.faiss_store:_initialize_empty_index:69 - Initialized empty FAISS index
+2025-09-18 12:57:05.600 | INFO     | __main__:main:44 - Downloading 3GPP documents for Release 17
+2025-09-18 12:57:05.600 | INFO     | data_ingestion.gpp_downloader:setup_initial_documents:156 - Setting up initial 3GPP documents for Release 17
+2025-09-18 12:57:05.600 | INFO     | data_ingestion.gpp_downloader:download_standard_documents:122 - Downloading TS 38.101-1: NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone
+2025-09-18 12:57:05.600 | INFO     | data_ingestion.gpp_downloader:download_document:86 - Downloading TS 38.101-1 from https://www.3gpp.org/ftp/Specs/archive/TS 38_series/TS 38.101-1/TS 381011-c00.zip
+2025-09-18 12:57:06.295 | ERROR    | data_ingestion.gpp_downloader:download_document:108 - Failed to download TS 38.101-1: 403 Client Error: Forbidden for url: https://www.3gpp.org/ftp/Specs/archive/TS%2038_series/TS%2038.101-1/TS%20381011-c00.zip
+2025-09-18 12:57:07.302 | INFO     | data_ingestion.gpp_downloader:download_standard_documents:122 - Downloading TS 38.101-2: NR; User Equipment (UE) radio transmission and reception; Part 2: Range 2 Standalone
+2025-09-18 12:57:07.302 | INFO     | data_ingestion.gpp_downloader:download_document:86 - Downloading TS 38.101-2 from https://www.3gpp.org/ftp/Specs/archive/TS 38_series/TS 38.101-2/TS 381012-c00.zip
+2025-09-18 12:57:07.891 | ERROR    | data_ingestion.gpp_downloader:download_document:108 - Failed to download TS 38.101-2: 403 Client Error: Forbidden for url: https://www.3gpp.org/ftp/Specs/archive/TS%2038_series/TS%2038.101-2/TS%20381012-c00.zip
+2025-09-18 12:57:08.897 | INFO     | data_ingestion.gpp_downloader:download_standard_documents:122 - Downloading TS 38.101-3: NR; User Equipment (UE) radio transmission and reception; Part 3: Range 1 and Range 2 Interworking
+2025-09-18 12:57:08.897 | INFO     | data_ingestion.gpp_downloader:download_document:86 - Downloading TS 38.101-3 from https://www.3gpp.org/ftp/Specs/archive/TS 38_series/TS 38.101-3/TS 381013-c00.zip
+2025-09-18 12:57:09.480 | ERROR    | data_ingestion.gpp_downloader:download_document:108 - Failed to download TS 38.101-3: 403 Client Error: Forbidden for url: https://www.3gpp.org/ftp/Specs/archive/TS%2038_series/TS%2038.101-3/TS%20381013-c00.zip
+2025-09-18 12:57:10.488 | INFO     | data_ingestion.gpp_downloader:download_standard_documents:122 - Downloading TS 38.104: NR; Base Station (BS) radio transmission and reception
+2025-09-18 12:57:10.488 | INFO     | data_ingestion.gpp_downloader:download_document:86 - Downloading TS 38.104 from https://www.3gpp.org/ftp/Specs/archive/TS 38_series/TS 38.104/TS 38104-c00.zip
+2025-09-18 12:57:11.071 | ERROR    | data_ingestion.gpp_downloader:download_document:108 - Failed to download TS 38.104: 403 Client Error: Forbidden for url: https://www.3gpp.org/ftp/Specs/archive/TS%2038_series/TS%2038.104/TS%2038104-c00.zip
+2025-09-18 12:57:12.078 | INFO     | data_ingestion.gpp_downloader:download_standard_documents:122 - Downloading TS 38.133: NR; Requirements for support of radio resource management
+2025-09-18 12:57:12.078 | INFO     | data_ingestion.gpp_downloader:download_document:86 - Downloading TS 38.133 from https://www.3gpp.org/ftp/Specs/archive/TS 38_series/TS 38.133/TS 38133-c00.zip
+2025-09-18 12:57:12.674 | ERROR    | data_ingestion.gpp_downloader:download_document:108 - Failed to download TS 38.133: 403 Client Error: Forbidden for url: https://www.3gpp.org/ftp/Specs/archive/TS%2038_series/TS%2038.133/TS%2038133-c00.zip
+2025-09-18 12:57:13.680 | INFO     | data_ingestion.gpp_downloader:setup_initial_documents:167 - Setup complete. Found 0 PDF documents
+2025-09-18 12:57:13.681 | ERROR    | __main__:main:52 - No PDF files found to process

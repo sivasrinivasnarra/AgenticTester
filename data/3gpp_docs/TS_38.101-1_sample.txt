@@ -1,0 +1,39 @@
+3GPP TS 38.101-1 V17.0.0 (2022-03)
+NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone
+
+6.2 Transmit Power
+6.2.1 Maximum Power Reduction (MPR)
+The UE shall be capable of transmitting at the maximum power level specified in clause 6.2.1.1 with a tolerance of ±2 dB.
+
+6.2.1.1 Maximum Output Power
+For UE power class 3, the maximum output power shall be 23 dBm ±2 dB.
+
+6.2.2 Power Control
+The UE shall implement power control according to the procedures specified in clause 6.2.2.1.
+
+6.2.2.1 Power Control Accuracy
+The power control accuracy shall be within ±0.5 dB of the commanded power level.
+
+6.6 Spectrum Emission
+6.6.1 Out-of-band emissions
+The UE shall comply with the out-of-band emission limits specified in clause 6.6.1.1.
+
+6.6.1.1 Out-of-band Emission Limits
+Out-of-band emissions shall not exceed -13 dBm in any 1 MHz measurement bandwidth.
+
+7.3 Receiver Sensitivity
+7.3.1 Minimum Sensitivity Level
+The UE receiver sensitivity shall be better than or equal to the minimum level specified in Table 7.3.1-1.
+
+Table 7.3.1-1: Minimum Sensitivity Levels
+Modulation    | Minimum Sensitivity (dBm)
+QPSK          | -93
+16QAM         | -89
+64QAM         | -84
+256QAM        | -79
+
+7.3.2 Adjacent Channel Selectivity
+The UE shall demonstrate adjacent channel selectivity as specified in clause 7.3.2.1.
+
+7.3.2.1 ACS Requirements
+The adjacent channel selectivity shall be at least 30 dB for the specified test conditions.

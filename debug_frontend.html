@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Debug Web Sources</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .source-item { border: 1px solid #ccc; margin: 10px 0; padding: 10px; }
+        .source-header { display: flex; justify-content: space-between; }
+        .source-type { background: #007bff; color: white; padding: 2px 8px; border-radius: 4px; }
+        .relevance-score { color: #28a745; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Debug Web Sources Display</h1>
+    <button onclick="testWebSources()">Test Web Sources</button>
+    <div id="results"></div>
+
+    <script>
+        function getSourceTypeIcon(sourceType) {
+            const icons = {
+                '3gpp': '📋',
+                'vendor': '🏭',
+                'industry': '🌐',
+                'web': '🔍'
+            };
+            return icons[sourceType] || '🔍';
+        }
+
+        function displayResults(result) {
+            const resultsDiv = document.getElementById('results');
+            
+            let html = `
+                <div class="results">
+                    <h3>✅ Generated ${result.test_cases.length} test cases</h3>
+                    <p><strong>Request ID:</strong> ${result.request_id}</p>
+                </div>
+            `;
+            
+            // Add web sources section if available
+            if (result.web_sources && result.web_sources.length > 0) {
+                html += `
+                    <div class="web-sources">
+                        <h3>🔍 Sources Consulted</h3>
+                        <p>These sources were searched to generate the test cases:</p>
+                        <div class="sources-list">
+                `;
+                
+                result.web_sources.forEach((source, index) => {
+                    const sourceTypeIcon = getSourceTypeIcon(source.source_type);
+                    html += `
+                        <div class="source-item">
+                            <div class="source-header">
+                                <span class="source-type">${sourceTypeIcon} ${source.source_type.toUpperCase()}</span>
+                                <span class="relevance-score">Relevance: ${(source.relevance_score * 100).toFixed(0)}%</span>
+                            </div>
+                            <h4><a href="${source.url}" target="_blank" rel="noopener noreferrer">${source.title}</a></h4>
+                            <p class="source-snippet">${source.snippet}</p>
+                            <p class="source-meta">
+                                <small>Found via: "${source.search_term}" | Rank: #${source.relevance_rank}</small>
+                            </p>
+                        </div>
+                    `;
+                });
+                
+                html += `
+                        </div>
+                    </div>
+                `;
+            }
+            
+            resultsDiv.innerHTML = html;
+        }
+
+        async function testWebSources() {
+            try {
+                const response = await fetch('/generate-test-cases', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        document_id: "test_doc",
+                        user_prompt: "Generate test cases for 5G base station RF conformance testing",
+                        categories: ["RF Conformance"],
+                        max_test_cases: 3
+                    })
+                });
+                
+                const result = await response.json();
+                console.log('API Response:', result);
+                console.log('Web Sources:', result.web_sources);
+                displayResults(result);
+            } catch (error) {
+                console.error('Error:', error);
+                document.getElementById('results').innerHTML = `<div class="error">Error: ${error.message}</div>`;
+            }
+        }
+    </script>
+</body>
+</html>

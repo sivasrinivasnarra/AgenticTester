@@ -1,0 +1,2 @@
+Serial Number,Category,Sub-Category,Test Description,Acceptance Criteria,Source References,Created At
+TC-RF-001,RF Conformance,Transmit Power,Verify that the equipment transmits at the specified power level within tolerance.,Transmit power shall be within ±0.5 dB of the specified value.,3GPP TS 38.101-1 clause 6.2.1; 3GPP TS 38.141-1 clause 6.1.1,2025-09-18T17:31:04.316289

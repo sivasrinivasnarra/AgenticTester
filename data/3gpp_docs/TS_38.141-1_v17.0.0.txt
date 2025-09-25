@@ -1,0 +1,66 @@
+3GPP TS 38.141-1 V17.0.0 (2022-03)
+NR; Base Station (BS) conformance testing; Part 1: Conducted conformance testing
+
+6.1 Transmit Power Tests
+6.1.1 Maximum Output Power Test
+The BS shall be tested for maximum output power according to the procedures specified in clause 6.1.1.1.
+
+6.1.1.1 Test Procedure
+The test shall be performed at the maximum power level for each supported frequency band.
+
+6.1.1.2 Test Requirements
+The measured power shall be within ±2 dB of the specified maximum power level.
+
+6.1.2 Power Control Test
+The BS shall be tested for power control accuracy according to the procedures specified in clause 6.1.2.1.
+
+6.1.2.1 Test Procedure
+The test shall be performed at various power levels within the operating range.
+
+6.1.2.2 Test Requirements
+The power control accuracy shall be within ±0.3 dB of the commanded power level.
+
+6.2 Spectrum Emission Tests
+6.2.1 Out-of-band Emission Test
+The BS shall be tested for out-of-band emissions according to the procedures specified in clause 6.2.1.1.
+
+6.2.1.1 Test Procedure
+The test shall be performed at the maximum power level for each supported frequency band.
+
+6.2.1.2 Test Requirements
+Out-of-band emissions shall not exceed -13 dBm in any 1 MHz measurement bandwidth.
+
+6.2.2 ACLR Test
+The BS shall be tested for ACLR according to the procedures specified in clause 6.2.2.1.
+
+6.2.2.1 Test Procedure
+The test shall be performed with a modulated signal at the maximum power level.
+
+6.2.2.2 Test Requirements
+The ACLR shall be at least 45 dB for the first adjacent channel and 50 dB for the second adjacent channel.
+
+7.1 Receiver Performance Tests
+7.1.1 Receiver Sensitivity Test
+The BS shall be tested for receiver sensitivity according to the procedures specified in clause 7.1.1.1.
+
+7.1.1.1 Test Procedure
+The test shall be performed with a modulated signal at the minimum sensitivity level.
+
+7.1.1.2 Test Requirements
+The receiver sensitivity shall meet the requirements specified in Table 7.1.1-1.
+
+Table 7.1.1-1: Receiver Sensitivity Requirements
+Modulation    | Minimum Sensitivity (dBm)
+QPSK          | -95
+16QAM         | -91
+64QAM         | -86
+256QAM        | -81
+
+7.1.2 Adjacent Channel Selectivity Test
+The BS shall be tested for adjacent channel selectivity according to the procedures specified in clause 7.1.2.1.
+
+7.1.2.1 Test Procedure
+The test shall be performed with a wanted signal and an adjacent channel interferer.
+
+7.1.2.2 Test Requirements
+The adjacent channel selectivity shall be at least 35 dB for the specified test conditions.
